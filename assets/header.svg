@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="370" viewBox="0 0 1000 370" role="img" aria-label="Uni: neon arcade meets hardware lab">
+<title>Uni: neon arcade meets hardware lab</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0d1117"/><stop offset="1" stop-color="#17132c"/></linearGradient>
+<linearGradient id="neon"><stop stop-color="#83f7c7"/><stop offset="0.55" stop-color="#b6a3ff"/><stop offset="1" stop-color="#ff739d"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#b6a3ff" stroke-opacity="0.07"/></pattern>
+</defs>
+<rect width="1000" height="370" rx="20" fill="url(#bg)"/>
+<rect width="1000" height="370" rx="20" fill="url(#grid)"/>
+<rect x="1" y="1" width="998" height="368" rx="19" fill="none" stroke="#303048"/>
+<path d="M32 39H250M32 331H968" stroke="url(#neon)" stroke-width="2"/>
+<circle cx="968" cy="39" r="4" fill="#83f7c7"><animate attributeName="opacity" values="1;.35;1" dur="4s" repeatCount="indefinite"/></circle>
+<text x="32" y="65" fill="#83f7c7" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" letter-spacing="3">PLAYER PROFILE / 9102</text><text x="29" y="179" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="112" font-weight="900" letter-spacing="8">UNI</text><text x="34" y="222" fill="#b6a3ff" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="18" letter-spacing="2">CODE. PLAY. TAKE THINGS APART.</text><text x="34" y="268" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14" >Roblox games / Linux drivers / unexpected experiments</text><text x="34" y="304" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" letter-spacing="2">CZECH REPUBLIC</text><text x="968" y="353" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" text-anchor="end" letter-spacing="2">NO BORING SIDE QUESTS</text><g transform="translate(748 81)">
+<path d="M15 0H155L175 22V167L190 192V220H0V192L15 167Z" fill="#121522" stroke="#b6a3ff" stroke-width="2"/>
+<path d="M15 0H155L165 28H5Z" fill="#b6a3ff" fill-opacity=".14"/>
+<rect x="29" y="43" width="127" height="92" rx="6" fill="#080d13" stroke="#83f7c7"/>
+<path d="M35 153H152L164 175H23Z" fill="#242236" stroke="#b6a3ff"/>
+<path d="M51 165V148" stroke="#ff739d" stroke-width="3"/><circle cx="51" cy="147" r="5" fill="#ff739d"/>
+<circle cx="115" cy="163" r="4" fill="#83f7c7"/><circle cx="133" cy="163" r="4" fill="#ff739d"/>
+<rect x="66" y="188" width="58" height="7" rx="2" fill="#080d13" stroke="#53516a"/>
+<g fill="#83f7c7">
+<path d="M71 66H79V74H71ZM103 66H111V74H103ZM79 74H103V82H79ZM63 82H119V90H63ZM55 90H127V106H55ZM55 106H63V114H55ZM119 106H127V114H119ZM71 106H87V114H71ZM95 106H111V114H95Z"/>
+</g>
+<path d="M71 90H79V98H71ZM103 90H111V98H103Z" fill="#080d13"/>
+<path d="M-36 62H-8M-22 48V76M205 112H233M219 98V126" stroke="#ff739d" stroke-opacity=".7"/>
+</g>
+</svg>

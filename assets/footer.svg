@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="90" viewBox="0 0 1000 90" role="img" aria-label="Player two is always welcome">
+<title>Player two is always welcome</title>
+<defs><linearGradient id="line"><stop stop-color="#83f7c7"/><stop offset=".5" stop-color="#b6a3ff"/><stop offset="1" stop-color="#ff739d"/></linearGradient></defs>
+<rect width="1000" height="90" rx="14" fill="#0d1117"/>
+<path d="M24 1H976" stroke="url(#line)" stroke-width="2"/><text x="500" y="39" fill="#b6a3ff" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15" text-anchor="middle" letter-spacing="3">PLAYER TWO IS ALWAYS WELCOME</text><text x="500" y="66" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" text-anchor="middle" letter-spacing="2">THANKS FOR STOPPING BY / KEEP EXPLORING</text>
+</svg>
