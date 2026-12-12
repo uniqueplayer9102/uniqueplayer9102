@@ -2,4 +2,3 @@ __pycache__/
 preview.html
 publish.sh
 deploy.sh
-.github/workflows/profile.yml

@@ -100,7 +100,7 @@ uni@workbench:~$ cat now.txt
 <p align="center">
   <img src="assets/activity.svg" width="100%" alt="Uni's public GitHub contribution grid and live account stats, rendered from GitHub account data." />
 </p>
-<p align="center"><sub>Real GitHub data. Custom artwork. Snapshot refreshed with the included Python renderer.</sub></p>
+<p align="center"><sub>Real GitHub data. Custom artwork. Updated daily by GitHub Actions. No third-party stats server.</sub></p>
 
 <br />
 
